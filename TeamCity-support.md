@@ -5,6 +5,11 @@ This template provides easily integrated [TeamCity Kotlin DSL](https://www.jetbr
 You need to install [TeamCity](https://www.jetbrains.com/teamcity/) and [configure your project](https://github.com/KonH/GameJamTemplate/wiki/Starting-your-project).
 
 # DSL configuration
+
+You need to edit [.teamcity/settings.kts](https://github.com/KonH/GameJamTemplate/blob/master/.teamcity/settings.kts) in your project:
+* Set required platforms to build in `platforms` (it's already set to "WebGL", "StandaloneWindows", "StandaloneOSX" by default)
+* If you want upload builds to [itch.io](https://itch.io): set `enablePublish = true` and provide required `publishUser` and `publishProject` (disabled by default)
+
 # TeamCity configuration
 1. Navigate to {teamcity-url}/admin/admin.html?item=projects
 2. Click at "Create project":
