@@ -14,15 +14,15 @@ You need to edit [.teamcity/settings.kts](https://github.com/KonH/GameJamTemplat
 1. Navigate to {teamcity-url}/admin/admin.html?item=projects
 2. Click at "Create project":
 
-<img src="https://media.githubusercontent.com/media/KonH/GameJamTemplate/master/Docs/Images/teamcity_ui_1.png" width="200"/>
+<img src="https://github.com/KonH/GameJamTemplate/blob/master/Docs/Images/teamcity_ui_1.png?raw=true" width="200"/>
 
 3. Enter repository URL and your credentials
 4. Enable synchronization with the VCS repository:
 
-<img src="https://media.githubusercontent.com/media/KonH/GameJamTemplate/master/Docs/Images/teamcity_ui_2.png" width="720"/>
+<img src="https://github.com/KonH/GameJamTemplate/blob/master/Docs/Images/teamcity_ui_2.png?raw=true" width="720"/>
 
 5. Now you can see all build configurations in TeamCity UI:
 
-<img src="https://media.githubusercontent.com/media/KonH/GameJamTemplate/master/Docs/Images/teamcity_ui_3.png" width="720"/>
+<img src="https://github.com/KonH/GameJamTemplate/blob/master/Docs/Images/teamcity_ui_3.png?raw=true" width="720"/>
 
 6. Configuration is done, now your builds will be produced automatically
