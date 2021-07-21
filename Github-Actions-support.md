@@ -2,7 +2,7 @@ This template provides an example of Github Actions support. It allows you to ma
 
 # Requirements
 
-To setup build you first need to activate the license - https://game.ci/docs/github/activation
+To setup build you first need to activate the license - https://game.ci/docs/github/activation.
 
 # Build process
 
