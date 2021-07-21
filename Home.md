@@ -5,3 +5,4 @@ There is a blank template for small game production for jam usage. It allows you
 * ## [Starting your project](https://github.com/KonH/GameJamTemplate/wiki/Starting-your-project)
 * ## [Command line build tools](https://github.com/KonH/GameJamTemplate/wiki/Command-line-build-tools)
 * ## [TeamCity support](https://github.com/KonH/GameJamTemplate/wiki/TeamCity-support)
+* ## [Github Actions support](https://github.com/KonH/GameJamTemplate/wiki/GithubActions-support)
